@@ -7,7 +7,7 @@ from blog.models import Post, User
 from blog.utils import save_picture, title_slugifier
 
 
-@app.route("/")
+@app.route("/homepage")
 def homepage():
     page_number = request.args.get('page', 1, type=int)
     #posts = Post.query.order_by(Post.created_at.desc()).paginate(page_number, 6, True)
@@ -111,7 +111,7 @@ def contact():
     return render_template("contact_page.html")
 
 
-@app.route("/login", methods=["GET", "POST"])
+@app.route("/", methods=["GET", "POST"])
 def login():
     if current_user.is_authenticated:
         return redirect(url_for('homepage'))
@@ -129,4 +129,4 @@ def login():
 @app.route("/logout")
 def logout():
     logout_user()
-    return redirect(url_for('homepage'))
+    return redirect(url_for('login'))

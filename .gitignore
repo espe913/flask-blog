@@ -1,0 +1,18 @@
+# Ambiente virtuale
+venv/
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# Altri file da escludere
+*.log
+.DS_Store

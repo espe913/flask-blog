@@ -1,5 +1,4 @@
 alembic==1.0.10
-cffi==1.12.3
 Click==7.0
 Flask==1.0.3
 Flask-Login==0.4.1
